@@ -38,10 +38,10 @@ TIP: To select an option you must type its number and then press the `<ENTER>` k
 Upon selecting a data format that you wish to process you must enter the data
 in the required format for the option that you have selected:
 
-  * Plain, i.e. 8, 12, 13 or 14 digits representing a GTIN-8, GTIN-12, GTIN-13 or GTIN-14.
-  * Bracketed AI element string, for example `(01)02112345678900(98)TEST(99)ABC123`
-  * Unbracketed AI element string (where `^` denotes FNC1), for example `^010211234567890098TEST^99ABC123`
-  * Digital Link URI, for example `https://id.gs1.org/01/2112345678900?98=TEST&99=ABC123`
+  * Plain data: 8, 12, 13 or 14 digits representing a GTIN-8, GTIN-12, GTIN-13 or GTIN-14.
+  * Unbracketed AI element string: Use "`^`" to denote FNC1, for example `^010211234567890098TEST^99ABC123`
+  * Digital Link URI: Example `https://id.gs1.org/01/2112345678900?98=TEST&99=ABC123`
+  * Bracketed AI element string: Omit any FNC1 characters, for example `(01)02112345678900(98)TEST(99)ABC123`
 
 After entering the data the input will be validated and transformed into
 several common GS1 syntaxes:
