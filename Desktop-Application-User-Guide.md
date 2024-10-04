@@ -1,7 +1,7 @@
 This guide provides basic instructions for getting started with the
-demonstration desktop application that comes with the **GS1 Syntax Engine**.
+demonstration desktop application that comes with the **GS1 Barcode Syntax Engine** ("Syntax Engine").
 
-A description of the GS1 Syntax Engine is provided on the
+A description of the Syntax Engine is provided on the
 [project homepage](https://github.com/gs1/gs1-syntax-engine/#readme).
 
 Launching the application
@@ -51,8 +51,8 @@ AI-value pairs will be extracted from element strings and Digital Link URIs and
 will be validated in the following ways:
 
   * Invalid syntactic structure for the detected input format: Ensure the input is correctly structured so that the AI-based data can be unambiguously extracted.
-  * AI data contents: The contents of the AIs will be validated using the structural rules defined in the GS1 Syntax Dictionary and any components will be processed by the corresponding Linters.
-  * AI associations: Unless "Validate AI associations" is unticked, the invalid pairings rules and mandatory pairing rules from the GS1 Syntax Dictionary will be applied to the input.
+  * AI data contents: The contents of the AIs will be validated using the structural rules defined in the GS1 Barcode Syntax Dictionary ("Syntax Dictionary") and any components will be processed by the corresponding Linters.
+  * AI associations: Unless "Validate AI associations" is unticked, the invalid pairings rules and mandatory pairing rules from the Syntax Dictionary will be applied to the input.
   * Repeated AI instances: To ensure that any duplicate instances of an AI have identical values. (To validate multiple data carriers on a trade item their AI element strings can be concatenated so that the overall message will be validated.)
 
 If the data is non-conforming then a descriptive error will be displayed. Note
@@ -62,7 +62,7 @@ application. Refer to the GS1 General Specifications and applicable
 application-specific specifications to determine what is the acceptable
 contents of the barcode.
 
-If your instance of the GS1 Syntax Dictionary and the GS1 Syntax Engine is out
+If your instance of the Syntax Dictionary and the Syntax Engine is out
 of date with respect to the current specification then it may be necessary to
 encode an AI that it knows nothing about. The application will prevent you from
 specifying unknown AIs unless the "Permit unknown AIs" option is checked.
