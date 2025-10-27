@@ -169,7 +169,7 @@ The asset should be downloaded and extracted to a suitable location on your loca
 
 You can launch it by double-clicking on the program icon. Upon launch, the main window will be displayed:
 
-![Main screen](images/web_service_demo.png)
+![Main screen](images/web_service_demo_user_app.png)
 
 Note: The first time that you attempt to run the application your antivirus
 software may block the attempt because the application or publisher isn't
