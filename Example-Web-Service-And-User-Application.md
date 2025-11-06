@@ -5,6 +5,10 @@ Barcode Syntax Engine** ("Syntax Engine").
 A description of the Syntax Engine is provided on the
 [project homepage](https://github.com/gs1/gs1-syntax-engine/#readme).
 
+The source code for the example web service is [provided here](https://github.com/gs1/gs1-syntax-engine/blob/main/src/js-wasm/example-web-service.node.mjs).
+
+The source code for the example web service user application is [provided here](https://github.com/gs1/gs1-syntax-engine/tree/main/src/js-wasm/example-web-service-user-dotnet-app).
+
 The example web service and demonstration user application can be co-installed
 as seperate processes on the same host, or installed on seperate connected
 hosts.
