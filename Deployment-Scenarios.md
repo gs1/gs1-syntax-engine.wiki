@@ -50,7 +50,7 @@ Node.js based user application
 
 - You are developing an application that runs within the **Node.js JavaScript runtime environment**.
 - You develop against the [JavaScript wrapper API](https://gs1.github.io/gs1-syntax-engine/js-wasm/) of the GS1 Barcode Syntax Engine.
-- Your application loads the wrapper and the **WASM or JavaScript-only build** of the GS1 Barcode Syntax Engine from the local filesystem (e.g., installed via npm).
+- Your application loads the wrapper and the **WASM or JavaScript-only build** of the GS1 Barcode Syntax Engine from the local filesystem (e.g., [installed via npm](https://www.npmjs.com/package/gs1encoder)).
 - This allows you to use the same API surface as browser applications, with Node.js providing the execution environment.
 - When the GS1 Barcode Syntax Engine is updated, you simply **redeploy or reinstall the npm package**, without changing your application code, as the API is designed to remain compatible.
 - This setup is ideal for **server-side JavaScript**, **CLI tools**, or **microservices** that process barcodes programmatically.
