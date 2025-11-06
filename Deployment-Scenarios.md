@@ -27,7 +27,7 @@ Managed code user application using the Syntax Engine bindings
 --------------------------------------------------------------
 
 - You are developing an application that runs in a **managed code environment**, such as **.NET (C#) or Java**.
-- You develop against the **object-oriented wrapper API** of the GS1 Barcode Syntax Engine, which provides a native interface in your target language.
+- You develop against the **object-oriented wrapper API** of the GS1 Barcode Syntax Engine, which provides a native interface in your target language such as [C#](https://gs1.github.io/gs1-syntax-engine/cs/) or [Java](https://gs1.github.io/gs1-syntax-engine/java/).
 - Your deployment includes the **language bindings** (native interface extensions) that connect your managed runtime to the **shared native library** build of the Syntax Engine.
 - The bindings are loaded at runtime using the language’s **foreign function interface (FFI)** or native extension mechanism.
 - When the GS1 Barcode Syntax Engine is updated, you will **redeploy the shared library and bindings**, but typically not your main application, as compatibility is maintained across versions.
