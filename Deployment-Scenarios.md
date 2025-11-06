@@ -4,7 +4,7 @@ The following describes various deployment scenarios for the GS1 Barcode Syntax 
 Standalone native code user application (statically linked)
 -----------------------------------------------------------
 
-- You are developing an application that compiles to native code in a language such as **C or C++**. [An example is provided](https://github.com/gs1/gs1-syntax-engine/wiki/Console-Application-User-Guide).
+- You are developing an application that compiles to native code in a language such as **C or C++**. An [example in C](https://github.com/gs1/gs1-syntax-engine/wiki/Console-Application-User-Guide) is provided.
 - You require your application executable to be **self-contained**, with no dependency on external shared libraries.
 - You develop directly against the [functional C API](https://gs1.github.io/gs1-syntax-engine/) of the GS1 Barcode Syntax Engine.
 - When the GS1 Barcode Syntax Engine is updated, you will **rebuild and redeploy** your application to incorporate the new version.
