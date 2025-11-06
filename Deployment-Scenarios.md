@@ -4,7 +4,7 @@ The following describes various deployment scenarios for the GS1 Barcode Syntax 
 Standalone native code user application (statically linked)
 -----------------------------------------------------------
 
-- You are developing an application that compiles to native code in a language such as **C or C++**.
+- You are developing an application that compiles to native code in a language such as **C or C++**. [An example is provided](https://github.com/gs1/gs1-syntax-engine/wiki/Console-Application-User-Guide).
 - You require your application executable to be **self-contained**, with no dependency on external shared libraries.
 - You develop directly against the [functional C API](https://gs1.github.io/gs1-syntax-engine/) of the GS1 Barcode Syntax Engine.
 - When the GS1 Barcode Syntax Engine is updated, you will **rebuild and redeploy** your application to incorporate the new version.
@@ -15,7 +15,7 @@ Standalone native code user application (statically linked)
 Native code user application linked against the Syntax Engine
 -------------------------------------------------------------
 
-- You are developing an application that compiles to native code in a language such as **C or C++**.
+- You are developing an application that compiles to native code in a language such as **C or C++**. [An example is provided](https://github.com/gs1/gs1-syntax-engine/wiki/Console-Application-User-Guide).
 - You deploy your application together with the GS1 Barcode Syntax Engine built as a **separate shared system library** (e.g. .dll, .so, .dylib)
 - You develop against the [functional C API](https://gs1.github.io/gs1-syntax-engine/) of the GS1 Barcode Syntax Engine.
 - Multiple applications can **share the same library instance**, reducing memory footprint and simplifying updates.
@@ -26,7 +26,7 @@ Native code user application linked against the Syntax Engine
 Managed code user application using the Syntax Engine bindings
 --------------------------------------------------------------
 
-- You are developing an application that runs in a **managed code environment**, such as **.NET (C#) or Java**.
+- You are developing an application that runs in a **managed code environment**, such as **.NET (C#) or Java**. An [example is C#](https://github.com/gs1/gs1-syntax-engine/wiki/Desktop-Application-User-Guide) and an [example in Java](https://github.com/gs1/gs1-syntax-engine/blob/main/src/java/Example.java) are provided.
 - You develop against the **object-oriented wrapper API** of the GS1 Barcode Syntax Engine, which provides a native interface in your target language such as [C#](https://gs1.github.io/gs1-syntax-engine/cs/) or [Java](https://gs1.github.io/gs1-syntax-engine/java/).
 - Your deployment includes the **language bindings** (native interface extensions) that connect your managed runtime to the **shared native library** build of the Syntax Engine.
 - The bindings are loaded at runtime using the language’s **foreign function interface (FFI)** or native extension mechanism.
