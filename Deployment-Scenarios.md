@@ -61,8 +61,7 @@ Syntax Engine as a web service supporting user applications
 
 - You are developing a **bespoke application** in a runtime environment that cannot easily link directly to external libraries (such as an ERP system module or report).
 - Your environment can **make HTTP requests** and **receive HTTP responses**.
-- You implement a **web service** -- for example, in Node.js -- that exposes **custom endpoints** (e.g., /scanData, /aiData, /dlURI) built on top of the GS1 Barcode Syntax Engine.
-- The web service internally loads the **JavaScript wrapper and WASM/JS Syntax Engine build** (as described in the Node.js scenario).
+- You implement a **web service** that internally links to the Syntax Engine (using one of the methods described above) -- for example, in Node.js -- that exposes **custom endpoints** (e.g., /scanData, /aiData, /dlURI).
 - Your bespoke application calls the web service endpoints to validate or parse barcode data and receives responses in standard formats such as JSON.
 - The web service can be deployed **locally** or **remotely**, provided network access is available.
 - You can maintain compatibility by **versioning your endpoints**, ensuring that updates to the GS1 Barcode Syntax Engine or service implementation do not break existing clients.
