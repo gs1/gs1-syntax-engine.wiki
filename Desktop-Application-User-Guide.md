@@ -4,6 +4,8 @@ demonstration desktop application that comes with the **GS1 Barcode Syntax Engin
 A description of the Syntax Engine is provided on the
 [project homepage](https://github.com/gs1/gs1-syntax-engine/#readme).
 
+The source code for the application is [provided here](https://github.com/gs1/gs1-syntax-engine/tree/main/src/dotnet-app).
+
 Launching the application
 -------------------------
 
