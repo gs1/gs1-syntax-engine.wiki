@@ -15,7 +15,7 @@ Standalone native code user application (statically linked)
 Native code user application linked against the Syntax Engine
 -------------------------------------------------------------
 
-- You are developing an application that compiles to native code in a language such as **C or C++**. [An example is provided](https://github.com/gs1/gs1-syntax-engine/wiki/Console-Application-User-Guide).
+- You are developing an application that compiles to native code in a language such as **C or C++**. An [example in C](https://github.com/gs1/gs1-syntax-engine/wiki/Console-Application-User-Guide) is provided.
 - You deploy your application together with the GS1 Barcode Syntax Engine built as a **separate shared system library** (e.g. .dll, .so, .dylib)
 - You develop against the [functional C API](https://gs1.github.io/gs1-syntax-engine/) of the GS1 Barcode Syntax Engine.
 - Multiple applications can **share the same library instance**, reducing memory footprint and simplifying updates.
