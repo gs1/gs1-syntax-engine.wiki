@@ -38,7 +38,7 @@ Browser-based user application
 ------------------------------
 
 - You are developing a **client-side web application** that runs entirely within a browser environment.
-- You develop against the **JavaScript wrapper API** of the GS1 Barcode Syntax Engine.
+- You develop against the [JavaScript wrapper API](https://gs1.github.io/gs1-syntax-engine/js-wasm/) of the GS1 Barcode Syntax Engine.
 - Your application loads the wrapper and **WASM or JavaScript-only resource** from a web server, alongside your HTML and JavaScript assets.
 - All processing occurs within the browser’s **JavaScript virtual machine**, ensuring data remains on the client side.
 - When the GS1 Barcode Syntax Engine is updated, you **redeploy the WASM/JS resource and wrapper** on your web server -- client applications automatically use the latest version.
@@ -49,7 +49,7 @@ Node.js based user application
 ------------------------------
 
 - You are developing an application that runs within the **Node.js JavaScript runtime environment**.
-- You develop against the **JavaScript wrapper API** of the GS1 Barcode Syntax Engine.
+- You develop against the [JavaScript wrapper API](https://gs1.github.io/gs1-syntax-engine/js-wasm/) of the GS1 Barcode Syntax Engine.
 - Your application loads the wrapper and the **WASM or JavaScript-only build** of the GS1 Barcode Syntax Engine from the local filesystem (e.g., installed via npm).
 - This allows you to use the same API surface as browser applications, with Node.js providing the execution environment.
 - When the GS1 Barcode Syntax Engine is updated, you simply **redeploy or reinstall the npm package**, without changing your application code, as the API is designed to remain compatible.
