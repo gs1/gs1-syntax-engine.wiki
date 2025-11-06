@@ -1,6 +1,3 @@
-Deployment Scenarios
-====================
-
 The following describes various deployment scenarios for the GS1 Barcode Syntax Engine.
 
 
