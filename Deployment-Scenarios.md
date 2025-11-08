@@ -120,6 +120,8 @@ Mobile app using the Syntax Engine bindings
 ```mermaid
 graph TB
     subgraph App["Mobile&nbsp;App&nbsp;Package&nbsp;(APK&nbsp;or&nbsp;IPA)"]
+        direction TB
+
         AppCode["Application Code<br/>(Kotlin / Java / Swift / Objective-C)"]
 
         subgraph Wrapper["Syntax&nbsp;Engine&nbsp;Wrapper&nbsp;Classes"]
