@@ -198,7 +198,7 @@ graph TB
 - All processing occurs within the browser’s **JavaScript virtual machine**, ensuring data remains on the client side.
 - When the GS1 Barcode Syntax Engine is updated, you **redeploy the WASM/JS resource and wrapper** on your web server — client applications automatically use the latest version.
 - This deployment is ideal for **interactive barcode validation tools**, **client-side data entry validation**, or **offline-capable web apps**.
-- A quick start guides for [creating a minimal browser app](https://gs1.github.io/gs1-syntax-engine/js-wasm/#quick-start-browser) is provided, as is a comprehensive example [HTML](https://github.com/gs1/gs1-syntax-engine/blob/main/src/js-wasm/example.html) + [JavaScript](https://github.com/gs1/gs1-syntax-engine/blob/main/src/js-wasm/example.mjs) web application.
+- A [quick start guide](https://gs1.github.io/gs1-syntax-engine/js-wasm/#quick-start-browser) for creating a minimal browser app is provided, as is a comprehensive example [HTML](https://github.com/gs1/gs1-syntax-engine/blob/main/src/js-wasm/example.html) + [JavaScript](https://github.com/gs1/gs1-syntax-engine/blob/main/src/js-wasm/example.mjs) web application.
 
 
 Node.js based user application
