@@ -69,7 +69,7 @@ Managed code application or mobile app using the Syntax Engine bindings
 
 ```mermaid
 graph TB
-    subgraph App["Managed User Application / Mobile App"]
+    subgraph App["Managed&nbsp;User&nbsp;Application&nbsp;/&nbsp;Mobile&nbsp;App"]
         AppCode["Application Code (C#/Java/Swift)"]
 
         subgraph Wrapper["Syntax&nbsp;Engine&nbsp;Wrapper&nbsp;Classes"]
