@@ -237,7 +237,7 @@ graph TB
 - This allows you to use the same API surface as browser applications, with Node.js providing the execution environment.
 - When the GS1 Barcode Syntax Engine is updated, you simply **redeploy or reinstall the npm package**, without changing your application code, as the API is designed to remain compatible.
 - This setup is ideal for **server-side JavaScript**, **CLI tools**, or **microservices** that process barcodes programmatically.
-- An [example Node.js console application](https://github.com/gs1/gs1-syntax-engine/blob/main/src/js-wasm/example.node.mjs) is provided.
+- A [quick start guide](https://gs1.github.io/gs1-syntax-engine/js-wasm/#quick-start) for creating a minimal Node.js application is provided, as is a comprehensive [example Node.js console application](https://github.com/gs1/gs1-syntax-engine/blob/main/src/js-wasm/example.node.mjs).
 
 
 Syntax Engine as a web service supporting user applications
