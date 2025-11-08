@@ -112,6 +112,7 @@ graph TB
 - When the GS1 Barcode Syntax Engine is updated, you will **redeploy the shared library and bindings**, but typically not your main application, as compatibility is maintained across versions.
 - This model is suited for **enterprise, desktop, or service applications** where managed languages are preferred.
 - Quick start guides for the [C#](https://gs1.github.io/gs1-syntax-engine/cs/#quick-start), [Java](https://gs1.github.io/gs1-syntax-engine/java/org/gs1/gs1encoders/package-summary.html#quick-start-heading) and [Swift](https://gs1.github.io/gs1-syntax-engine/swift/#quick-start) wrappers are provided, as are comprehensive examples for a [WPF-based GUI for C#](https://github.com/gs1/gs1-syntax-engine/wiki/Desktop-Application-User-Guide) and console examples [for Java](https://github.com/gs1/gs1-syntax-engine/blob/main/src/java/Example.java) and [for Swift](https://github.com/gs1/gs1-syntax-engine/blob/main/src/swift/Example.swift).
+- Additionally there are quick start guides for building [Android](https://gs1.github.io/gs1-syntax-engine/java/org/gs1/gs1encoders/package-summary.html#android-mobile-app-quick-start-heading) and [iOS](https://gs1.github.io/gs1-syntax-engine/swift/#ios-mobile-app-quick-start) mobile apps, as well as comprehensive example applications for [Android](https://github.com/gs1/gs1-syntax-engine/tree/main/src/android) and [iOS](https://github.com/gs1/gs1-syntax-engine/tree/main/src/ios).
 
 
 Browser-based user application
