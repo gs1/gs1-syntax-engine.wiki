@@ -111,7 +111,7 @@ graph TB
 - The bindings are loaded at runtime using the language’s **foreign function interface (FFI)** or native extension mechanism.
 - When the GS1 Barcode Syntax Engine is updated, you will **redeploy the shared library and bindings**, but typically not your main application, as compatibility is maintained across versions.
 - This model is suited for **enterprise, desktop, or service applications** where managed languages are preferred.
-- A WPF-based GUI example [for C#](https://github.com/gs1/gs1-syntax-engine/wiki/Desktop-Application-User-Guide) and console examples [for Java](https://github.com/gs1/gs1-syntax-engine/blob/main/src/java/Example.java) and [for Swift](https://github.com/gs1/gs1-syntax-engine/blob/main/src/swift/Example.swift) are provided.
+- Quick start guides for the [C#](https://gs1.github.io/gs1-syntax-engine/cs/#quick-start), [Java](https://gs1.github.io/gs1-syntax-engine/java/org/gs1/gs1encoders/package-summary.html#quick-start-heading) and [Swift](https://gs1.github.io/gs1-syntax-engine/swift/#quick-start) wrappers are provided, as are comprehensive examples for a [WPF-based GUI for C#](https://github.com/gs1/gs1-syntax-engine/wiki/Desktop-Application-User-Guide) and console examples [for Java](https://github.com/gs1/gs1-syntax-engine/blob/main/src/java/Example.java) and [for Swift](https://github.com/gs1/gs1-syntax-engine/blob/main/src/swift/Example.swift).
 
 
 Browser-based user application
