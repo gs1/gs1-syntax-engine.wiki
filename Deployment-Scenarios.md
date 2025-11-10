@@ -109,7 +109,7 @@ graph TB
 - You develop against the **object-oriented wrapper API** of the GS1 Barcode Syntax Engine, which provides a native interface in your target language such as [C#](https://gs1.github.io/gs1-syntax-engine/cs/), [Java](https://gs1.github.io/gs1-syntax-engine/java/) or [Swift](https://gs1.github.io/gs1-syntax-engine/swift/).
 - Your deployment includes the **language bindings** (native interface extensions) that connect your managed runtime to the **shared native library** build of the Syntax Engine.
 - The bindings are loaded at runtime using the language’s **foreign function interface (FFI)** or native extension mechanism.
-- When the GS1 Barcode Syntax Engine is updated, you will **redeploy the shared library and bindings**, but typically not a desktop or server application since compatibility is maintained across versions.
+- When the GS1 Barcode Syntax Engine is updated, you will **redeploy the shared library and bindings**, but typically not your application since compatibility is maintained across versions.
 - This model is suited for **enterprise, desktop, or service applications** where managed languages are preferred.
 - Quick start guides for the [C#](https://gs1.github.io/gs1-syntax-engine/cs/#quick-start), [Java](https://gs1.github.io/gs1-syntax-engine/java/org/gs1/gs1encoders/package-summary.html#quick-start-heading) and [Swift](https://gs1.github.io/gs1-syntax-engine/swift/#quick-start) wrappers are provided, as are comprehensive examples for a [WPF-based GUI for C#](https://github.com/gs1/gs1-syntax-engine/wiki/Desktop-Application-User-Guide) and console examples [for Java](https://github.com/gs1/gs1-syntax-engine/blob/main/src/java/Example.java) and [for Swift](https://github.com/gs1/gs1-syntax-engine/blob/main/src/swift/Example.swift).
 
@@ -155,7 +155,7 @@ graph TB
 
 - You are developing a **mobile app** that runs on **Android** or **iOS**.
 - You develop against the **object-oriented wrapper API** of the GS1 Barcode Syntax Engine, which provides a native interface in your target language: [Java (Android)](https://gs1.github.io/gs1-syntax-engine/java/) or [Swift (iOS)](https://gs1.github.io/gs1-syntax-engine/swift/).
-- Your deployment includes the **language bindings** (native interface extensions) that connect your mobile development platform to a bundled instance of the **shared native library** build of the Syntax Engine.
+- Your deployment includes the **language bindings** that connect your mobile development language to a bundled instance of the Syntax Engine as a **shared (native) library** using NDK bindings / C bridging.
 - When the GS1 Barcode Syntax Engine is updated, you will typically **redeploy your mobile application**.
 - Quick start guides for building mobile apps [for Android](https://gs1.github.io/gs1-syntax-engine/java/org/gs1/gs1encoders/package-summary.html#android-mobile-app-quick-start-heading) and [for iOS](https://gs1.github.io/gs1-syntax-engine/swift/#ios-mobile-app-quick-start) are provided, as well as comprehensive example applications for [Android](https://github.com/gs1/gs1-syntax-engine/tree/main/src/android) and [iOS](https://github.com/gs1/gs1-syntax-engine/tree/main/src/ios).
 
