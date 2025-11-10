@@ -60,14 +60,16 @@ doing by using the `verbose` option.
 
     node.exe example-web-service.node.mjs /verbose
 
-Note that by default, the web service listens only for local connections via
+By default, the web service listens only for local connections via
 the IPv4 localhost interface (127.0.0.1) on port TCP/3030. This can be changed
-by modifying the corresponding constants in the script.
+by specifying the bind and port options:
+
+    node.exe example-web-service.node.mjs /verbose /bind=0.0.0.0 /port=8080
 
 Depending upon your configured interface and port, the output will be something like:
 
 ```
-Web service is running on 127.0.0.1:3030
+Web service is running on 0.0.0.0:8080
 Verbose logging enabled (output to stdout)
 ```
 
@@ -83,7 +85,7 @@ the output file using the following PowerShell command:
 
 ### Testing the web service
 
-In order to test the local web service you can make a HTTP call to the
+In order to test a local install of the web service running on port 3030 you can make a HTTP call to the
 `dataStr` endpoint as follows:
 
     curl.exe -i 'http://127.0.0.1:3030/dataStr?input=HTTPS://ID.EXAMPLE.ORG/01/12312312312319?99=ASDFEE'
