@@ -135,19 +135,15 @@ graph TB
             linkStyle 0 stroke:transparent,fill:none;
         end
 
-        Bindings["Language-based<br/>'bindings'"]
-
         Lib["Bundled<br/>Syntax Engine<br/>shared library"]
 
     end
 
     AppCode -->|Object-Oriented API| Wrapper
-    Wrapper -->|Native Extensions| Bindings
-    Bindings -->|Foreign Function<br/>Interface| Lib
+    Wrapper -->|NDK bindings /<br/>bridging layer| Lib
 
     style App fill:#f9f9f9,stroke:#333,stroke-width:3px
     style Wrapper fill:#fff,stroke:#666,stroke-width:2px,stroke-dasharray: 5 5
-    style Bindings fill:#e8e8e8,stroke:#666,stroke-width:2px,stroke-dasharray: 5 5
     style Lib fill:#f9f9f9,stroke:#666,stroke-width:3px
     style JavaWrapper fill:#e8e8e8,stroke:#666,stroke-width:2px,stroke-dasharray: 5 5
     style SwiftWrapper fill:#e8e8e8,stroke:#666,stroke-width:2px,stroke-dasharray: 5 5
