@@ -29,7 +29,7 @@ graph TB
 - When the GS1 Barcode Syntax Engine is updated, you will **rebuild and redeploy** your application to incorporate the new version.
 - You may choose to **vendor the GS1 Barcode Syntax Engine source code** within your project or maintain it separately and link it statically during your build process.
 - This deployment model is ideal for **embedded systems**, **offline environments**, or **portable binaries** where external dependencies are undesirable.
-- An [example console application in C](https://github.com/gs1/gs1-syntax-engine/wiki/Console-Application-User-Guide) is provided.
+- A [quick start guide for the C](https://gs1.github.io/gs1-syntax-engine/c/#quick-start) is provided, as is a comprehensive [example console application in C](https://github.com/gs1/gs1-syntax-engine/wiki/Console-Application-User-Guide).
 
 
 Native code user application linked against the Syntax Engine
@@ -61,7 +61,7 @@ graph TB
 - Multiple applications can **share the same library instance**, reducing memory footprint and simplifying updates.
 - When the GS1 Barcode Syntax Engine is updated, you **redeploy only the shared library**, typically without needing to rebuild or redeploy your application, as newer versions are generally **API-compatible**.
 - You can either link **dynamically at build time** or **load the library at runtime** using the platform’s dynamic linking mechanisms.
-- An [example console application in C](https://github.com/gs1/gs1-syntax-engine/wiki/Console-Application-User-Guide) is provided.
+- A [quick start guide for the C](https://gs1.github.io/gs1-syntax-engine/c/#quick-start) is provided, as is a comprehensive [example console application in C](https://github.com/gs1/gs1-syntax-engine/wiki/Console-Application-User-Guide).
 
 
 Managed code application using the Syntax Engine bindings
