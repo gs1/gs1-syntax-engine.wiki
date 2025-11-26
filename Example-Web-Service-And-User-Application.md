@@ -140,7 +140,12 @@ a privileged user you may be able to install it as a background service.
 
 Before attempting to install the web service as a background service, first ensure that it is working correctly from a terminal, as described above.
 
-Once you are satisfied that it is working, run the following in a terminal within the extracted directory to install the background service:
+Once you are satisfied that it is working, install and link the required `node-windows` module by running the following commands in a terminal within the extracted directory:
+
+    npm install -g node-windows
+    npm link node-windows
+
+Then run the following to install the background service:
 
     node.exe example-web-service.node.mjs /verbose /logfile=C:\syntaxengine.log /installservice
 
