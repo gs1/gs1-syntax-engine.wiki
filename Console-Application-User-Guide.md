@@ -15,6 +15,10 @@ cd [location that you placed the binary]
 ./gs1encoders-linux.bin
 ```
 
+Note: On Windows, the application requires the [Microsoft Visual C++
+Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist)
+to be installed on the target system.
+
 Note: The first time that you attempt to run the application your antivirus
 software may block the attempt because the application or publisher isn't
 recognised. You should be able to click "more info" (or similar), read the

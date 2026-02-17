@@ -14,6 +14,10 @@ from source) as described on the
 [project homepage](https://github.com/gs1/gs1-syntax-engine/#readme), you can launch
 it by double-clicking on the program icon.
 
+Note: The application requires the [Microsoft Visual C++
+Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist)
+to be installed on the target system.
+
 Note: The first time that you attempt to run the application your antivirus
 software may block the attempt because the application or publisher isn't
 recognised. You should be able to click "more info" (or similar), read the
