@@ -15,7 +15,7 @@ graph TB
         SyntaxEngine["Syntax Engine<br/>C functions"]
     end
 
-    AppCode -->|Functional API| SyntaxEngine
+    AppCode -->|C/C++ API| SyntaxEngine
 
     style App fill:#f9f9f9,stroke:#333,stroke-width:3px
     style SyntaxEngine fill:#e8e8e8,stroke:#666,stroke-width:2px,stroke-dasharray: 5 5
@@ -46,7 +46,7 @@ graph TB
         SyntaxEngine["Syntax Engine<br/>C functions"]
     end
 
-    AppCode -->|Functional API| SyntaxEngine
+    AppCode -->|C/C++ API| SyntaxEngine
 
     style App fill:#f9f9f9,stroke:#333,stroke-width:3px
     style Lib fill:#f9f9f9,stroke:#333,stroke-width:3px
