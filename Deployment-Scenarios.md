@@ -25,7 +25,7 @@ graph TB
 
 - You are developing an application that compiles to native code in a language such as **C or C++**.
 - You require your application executable to be **self-contained**, with no dependency on external shared libraries.
-- You develop directly against the [functional C API](https://gs1.github.io/gs1-syntax-engine/) of the GS1 Barcode Syntax Engine.
+- You develop directly against the [C API or C++ API](https://gs1.github.io/gs1-syntax-engine/) of the GS1 Barcode Syntax Engine.
 - When the GS1 Barcode Syntax Engine is updated, you will **rebuild and redeploy** your application to incorporate the new version.
 - You may choose to **vendor the GS1 Barcode Syntax Engine source code** within your project or maintain it separately and link it statically during your build process.
 - This deployment model is ideal for **embedded systems**, **offline environments**, or **portable binaries** where external dependencies are undesirable.
@@ -57,7 +57,7 @@ graph TB
 
 - You are developing an application that compiles to native code in a language such as **C or C++**.
 - You deploy your application together with the GS1 Barcode Syntax Engine built as a **separate shared system library** (e.g. .dll, .so, .dylib)
-- You develop against the [functional C API](https://gs1.github.io/gs1-syntax-engine/) of the GS1 Barcode Syntax Engine.
+- You develop against the [C API or C++ API](https://gs1.github.io/gs1-syntax-engine/) of the GS1 Barcode Syntax Engine.
 - Multiple applications can **share the same library instance**, reducing memory footprint and simplifying updates.
 - When the GS1 Barcode Syntax Engine is updated, you **redeploy only the shared library**, typically without needing to rebuild or redeploy your application, as newer versions are generally **API-compatible**.
 - You can either link **dynamically at build time** or **load the library at runtime** using the platform’s dynamic linking mechanisms.
