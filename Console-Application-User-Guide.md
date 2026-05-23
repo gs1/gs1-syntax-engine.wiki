@@ -2,7 +2,7 @@ This guide provides basic instructions for getting started with the demonstratio
 
 An overview of the features of the application is provided on the [project homepage](https://github.com/gs1/gs1-syntax-engine/#readme).
 
-The source code for the application is [provided here](https://github.com/gs1/gs1-syntax-engine/blob/main/src/c-lib/gs1encoders-app.c).
+The source code for the application is [provided here](https://github.com/gs1/gs1-syntax-engine/blob/main/src/c-lib/gs1encoders-cpp-app.cpp).
 
 
 Launching the application
