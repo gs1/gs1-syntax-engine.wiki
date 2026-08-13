@@ -1,6 +1,6 @@
 The following describes various deployment scenarios for the GS1 Barcode Syntax Engine.
 
-#### Key:
+**Key:**
 
   - Light blue elements are software components that the user is responsible for programming.
   - Hyperlinked elements are specific GS1 Barcode Syntax Engine APIs that the user programs against.
