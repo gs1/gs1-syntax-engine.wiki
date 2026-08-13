@@ -11,8 +11,10 @@ Standalone native code user application (statically linked)
 ```mermaid
 graph TB
     subgraph App["Native&nbsp;User&nbsp;Application&nbsp;(statically&nbsp;linked)"]
-        AppCode["Application Code<br/>(C/C++)"]
-        SyntaxEngine["Syntax Engine<br/>C functions"]
+        AppCode["`Application Code
+        (C/C++)`"]
+        SyntaxEngine["`Syntax Engine
+        C functions`"]
     end
 
     AppCode -->|C/C++ API| SyntaxEngine
@@ -39,11 +41,13 @@ Native code user application linked against the Syntax Engine
 graph TB
 
     subgraph App["Native&nbsp;User&nbsp;Application&nbsp;(dynamically&nbsp;linked)"]
-        AppCode["Application Code<br/>(C/C++)"]
+        AppCode["`Application Code
+        (C/C++)`"]
     end
 
     subgraph Lib["Syntax&nbsp;Engine&nbsp;shared&nbsp;library&nbsp;(.dll,&nbsp;.so,&nbsp;.dylib)"]
-        SyntaxEngine["Syntax Engine<br/>C functions"]
+        SyntaxEngine["`Syntax Engine
+        C functions`"]
     end
 
     AppCode -->|C/C++ API| SyntaxEngine
@@ -82,14 +86,18 @@ graph TB
             linkStyle 1 stroke:transparent,fill:none;
         end
 
-        Bindings["Language-based<br/>'bindings'"]
+        Bindings["`Language-based
+        'bindings'`"]
     end
 
-    Lib["Syntax Engine<br/>shared library<br/>(.dll, .so, .dylib)"]
+    Lib["`Syntax Engine
+    shared library
+    (.dll, .so, .dylib)`"]
 
     AppCode -->|Object-Oriented API| Wrapper
     Wrapper -->|Native Extensions| Bindings
-    Bindings -->|Foreign Function<br/>Interface| Lib
+    Bindings -->|"`Foreign Function
+    Interface`"| Lib
 
     style App fill:#f9f9f9,stroke:#333,stroke-width:3px
     style Wrapper fill:#fff,stroke:#666,stroke-width:2px,stroke-dasharray: 5 5
@@ -122,25 +130,31 @@ graph TB
     subgraph App["Mobile&nbsp;App&nbsp;Package&nbsp;(APK&nbsp;or&nbsp;IPA)"]
         direction TB
 
-        AppCode["Application Code<br/>(Kotlin / Java / Swift / Objective-C)"]
+        AppCode["`Application Code
+        (Kotlin / Java / Swift / Objective-C)`"]
 
         subgraph Wrapper["Syntax&nbsp;Engine&nbsp;Wrapper&nbsp;Classes"]
             direction LR
 
-            JavaWrapper["Java<br/>(Android)"]
-            SwiftWrapper["Swift<br/>(iOS)"]
+            JavaWrapper["`Java
+            (Android)`"]
+            SwiftWrapper["`Swift
+            (iOS)`"]
 
             JavaWrapper ---|or| SwiftWrapper
 
             linkStyle 0 stroke:transparent,fill:none;
         end
 
-        Lib["Bundled<br/>Syntax Engine<br/>shared library"]
+        Lib["`Bundled
+        Syntax Engine
+        shared library`"]
 
     end
 
     AppCode -->|Object-Oriented API| Wrapper
-    Wrapper -->|NDK bindings /<br/>bridging layer| Lib
+    Wrapper -->|"`NDK bindings /
+    bridging layer`"| Lib
 
     style App fill:#f9f9f9,stroke:#333,stroke-width:3px
     style Wrapper fill:#fff,stroke:#666,stroke-width:2px,stroke-dasharray: 5 5
@@ -167,14 +181,18 @@ Browser-based user application
 graph TB
 
     subgraph Browser["Browser Application"]
-        AppCode["Application Code<br/>(JavaScript)"]
+        AppCode["`Application Code
+        (JavaScript)`"]
         HTML["HTML"]
         CSS["CSS"]
     end
 
     subgraph Resources["Downloaded Web Assets"]
-        Wrapper["JavaScript<br/>wrapper<br/>module"]
-        Engine["Syntax Engine<br/>WASM build"]
+        Wrapper["`JavaScript
+        wrapper
+        module`"]
+        Engine["`Syntax Engine
+        WASM build`"]
     end
 
     AppCode -->|Object-Oriented API| Wrapper
@@ -206,12 +224,16 @@ graph TB
     subgraph NodeApp["Node.js Application"]
         direction TB
 
-        AppCode["Application Code<br/>(JavaScript)"]
+        AppCode["`Application Code
+        (JavaScript)`"]
 
         subgraph Resources["NPM Package"]
             direction TB
-            Wrapper["JavaScript<br/>wrapper<br/>module"]
-            Engine["Syntax Engine<br/>WASM build"]
+            Wrapper["`JavaScript
+            wrapper
+            module`"]
+            Engine["`Syntax Engine
+            WASM build`"]
             Wrapper -->|WASM Loader| Engine
         end
 
@@ -242,18 +264,27 @@ Syntax Engine as a web service supporting user applications
 ```mermaid
 graph TB
     subgraph ExtSys["Frontend System"]
-        UserApp["Client Application Code<br/>(E.g. P.o.S. / ERP module)"]
+        UserApp["`Client Application Code
+        (E.g. P.o.S. / ERP module)`"]
     end
 
     subgraph WebService["Backend or Local Node.js Service"]
         direction TB
 
-        Service["Server Application Code<br/><br/>Custom endpoints, e.g.<br/>- /scanData<br/>- /AIdata<br/>- /dlURI"]
+        Service["`Server Application Code
+&nbsp;
+Custom endpoints, e.g.
+\- /scanData
+\- /AIdata
+\- /dlURI`"]
 
         subgraph Resources["NPM Package"]
             direction TB
-            Wrapper["JavaScript<br/>wrapper<br/>module"]
-            Engine["Syntax Engine<br/>WASM build"]
+            Wrapper["`JavaScript
+            wrapper
+            module`"]
+            Engine["`Syntax Engine
+            WASM build`"]
         end
 
     end
@@ -262,7 +293,8 @@ graph TB
         DB["E.g. Master data"]
     end
 
-    UserApp <-->|HTTP request/<br/>HTTP response| Service
+    UserApp <-->|"`HTTP request/
+    HTTP response`"| Service
     Service -->|Object-Oriented API| Wrapper
     Wrapper -->|WASM Loader| Engine
     UserApp <-.-> Backend
